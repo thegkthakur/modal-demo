@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("https://cdn.pixabay.com/photo/2024/09/22/23/40/butterfly-9067326_1280.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+}
+.App {
+  text-align: center;
+}
+.open-modal {
+  top: 20px;
+  margin-bottom: 20px;
+  position: relative;
+  min-width: 130px;
+  min-height: 30px;
+  border: none;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.open-modal:hover {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+}
